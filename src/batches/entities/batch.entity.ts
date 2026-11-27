@@ -17,7 +17,7 @@ export enum BatchStatus {
 
 // One stock-in of a product. The same product can have many batches,
 // each with its own expiration date. This is what makes expiration tracking possible.
-@Entity('Batch')
+@Entity('batch')
 export class Batch {
   @PrimaryGeneratedColumn({ name: 'BatchID' })
   batchId: number;
